@@ -1,0 +1,50 @@
+{
+  "name": "@exspeedite/freight-margin-detention-shield",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic Pre-Billing Freight Margin Shield, $0/$0.01/Missing-FSC billing trap detector, and CheckPoint GPS arrival/departure detention proof calculator for motor carriers and freight brokerages.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "freight",
+    "trucking",
+    "tms",
+    "freight-billing",
+    "margin-shield",
+    "detention",
+    "detention-calculator",
+    "fuel-surcharge",
+    "accounting-reconciliation",
+    "quickbooks-online",
+    "sage-intacct",
+    "brokerage",
+    "logistics",
+    "zero-dependency",
+    "exspeedite"
+  ],
+  "author": "Exspeedite LLC <support@exspeedite.com> (https://exspeedite.com/)",
+  "license": "MIT",
+  "homepage": "https://exspeedite.com/quiet-board-exception-dispatch-ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/exspeedite-freight-margin-detention-shield.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stjmelliott/exspeedite-freight-margin-detention-shield/issues",
+    "email": "support@exspeedite.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
