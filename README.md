@@ -1,3 +1,5 @@
+![EXSPEEDITE Freight Margin & Detention Shield](https://exspeedite.com/assets/brand-blast/github-banner-margin-detention-shield-1280x640.png)
+
 # @exspeedite/freight-margin-detention-shield
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](./LICENSE)
